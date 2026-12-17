@@ -260,7 +260,7 @@ namespace Deucarian.SelectionSuite.Samples.SelectionDemo
             rootLayout.childForceExpandHeight = false;
             rootLayout.childForceExpandWidth = true;
 
-            Text title = CreateText("Title", root, "Deucarian Selection Suite", 18, TextAnchor.MiddleLeft);
+            Text title = CreateText("Title", root, "KernKit Selection Suite", 18, TextAnchor.MiddleLeft);
             title.fontStyle = FontStyle.Bold;
             AddLayoutElement(title.gameObject, 28f);
 
