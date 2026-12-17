@@ -1,4 +1,4 @@
-# Deucarian Selection Suite
+# KernKit Selection Suite
 
 ## What this is
 
@@ -48,7 +48,7 @@ CoreState remains the source of truth for application/data selection. The suite 
 
 ## Install
 
-Install through the Deucarian Package Installer by choosing `Selection Suite` in the `Suites` category.
+Install through KernKit Package Installer by choosing `Selection Suite` in the `Suites` category.
 
 Stable:
 
@@ -130,7 +130,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
@@ -139,7 +139,7 @@ See [LICENSE.md](LICENSE.md).
 
 ## Quick Start
 
-1. Install the package through Deucarian Package Installer or Unity Package Manager using the URL above.
+1. Install the package through KernKit Package Installer or Unity Package Manager using the URL above.
 2. Let Unity finish resolving packages and compiling assemblies.
 3. Import the `Selection Demo` sample if you want a working reference scene or setup.
 4. Start from the package README sections above and the public runtime/editor APIs in this repository.
